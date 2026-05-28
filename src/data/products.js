@@ -5,8 +5,8 @@ export const products = [
     name: "Servo Controlled Voltage Stabilizer",
     shortDesc: "Experienced team of engineers develops all products under stringent quality standards for reliable power conditioning.",
     fullDesc: "Our Servo Controlled Voltage Stabilizers are manufactured with top quality materials to ensure highly accurate output voltage...",
-    images: ["/src/assets/images/products/Single Phase Air Cooled Servo Voltage Stabilizer.jpg","/src/assets/images/products/Single Phase Air Cooled Servo Voltage Stabilizer1.jpg","/src/assets/images/products/Single Phase Air Cooled Servo Voltage Stabilizer2.jpg","/src/assets/images/products/Single Phase Air Cooled Servo Voltage Stabilizer3.jpg","/src/assets/images/products/Single Phase Air Cooled Servo Voltage Stabilizer4.jpg","/src/assets/images/products/Single Phase Air Cooled Servo Voltage Stabilizer5.jpg","/src/assets/images/products/Single Phase Air Cooled Servo Voltage Stabilizer6.jpg","/src/assets/images/products/Single Phase Air Cooled Servo Voltage Stabilizer7.jpg"], // Ensure these paths align with your imports if needed, or we'll adjust later
-    cataloguePdf: "/src/assets/images/products/combined product display.pdf",
+    images: ["/images/products/Single Phase Air Cooled Servo Voltage Stabilizer.jpg","/images/products/Single Phase Air Cooled Servo Voltage Stabilizer1.jpg","/images/products/Single Phase Air Cooled Servo Voltage Stabilizer2.jpg","/images/products/Single Phase Air Cooled Servo Voltage Stabilizer3.jpg","/images/products/Single Phase Air Cooled Servo Voltage Stabilizer4.jpg","/images/products/Single Phase Air Cooled Servo Voltage Stabilizer5.jpg","/images/products/Single Phase Air Cooled Servo Voltage Stabilizer6.jpg","/images/products/Single Phase Air Cooled Servo Voltage Stabilizer7.jpg"], // Ensure these paths align with your imports if needed, or we'll adjust later
+    cataloguePdf: "/images/products/combined product display.pdf",
     category: "Stabilizer",
   },
   {
@@ -15,8 +15,8 @@ export const products = [
     name: "Linear Servo Voltage Regulator",
     shortDesc: "Employs vertical windings with Carbon Rollers on both sides using heavy-section electrolytic grade materials.",
     fullDesc: "Designed for heavy continuous loads, linear voltage regulators maintain stable voltage through carbon rollers on vertical tracks...",
-    images: ["/src/assets/images/products/Linear Servo Voltage Stabilizer (Roller Type).jpg"],
-    cataloguePdf: "/src/assets/images/products/combined product display.pdf",
+    images: ["/images/products/Linear Servo Voltage Stabilizer (Roller Type).jpg"],
+    cataloguePdf: "/images/products/combined product display.pdf",
     category: "Stabilizer",
   },
   {
@@ -25,8 +25,8 @@ export const products = [
     name: "LT Isolation Transformer",
     shortDesc: "Primary and secondary windings electrically isolated to protect sensitive equipment from power disturbances.",
     fullDesc: "The LT isolation transformers provide total electrical and galvanic isolation between primary and secondary windings...",
-    images: ["/src/assets/images/products/Isolation Transformer(IT).jpg","/src/assets/images/products/Isolation Transformer(IT)1.jpg","/src/assets/images/products/Isolation Transformer(IT)2.jpg"],
-    cataloguePdf: "/src/assets/images/products/combined product display.pdf",
+    images: ["/images/products/Isolation Transformer(IT).jpg","/images/products/Isolation Transformer(IT)1.jpg","/images/products/Isolation Transformer(IT)2.jpg"],
+    cataloguePdf: "/images/products/combined product display.pdf",
     category: "Transformer",
   },
   {
@@ -35,8 +35,8 @@ export const products = [
     name: "Static Voltage Stabilizer IGBT",
     shortDesc: "Operates single or three phase with wide input range using static semiconductor control output.",
     fullDesc: "State of the art IGBT based static voltage stabilizers without moving parts for instantaneous correction...",
-    images: ["/src/assets/images/products/Three Phase Air Cooled Servo Voltage Stabilzer.jpg","/src/assets/images/products/Three Phase Air Cooled Servo Voltage Stabilzer1.jpg","/src/assets/images/products/Three Phase Air Cooled Servo Voltage Stabilzer2.jpg","/src/assets/images/products/Three Phase Air Cooled Servo Voltage Stabilzer3.jpg","/src/assets/images/products/Three Phase Air Cooled Servo Voltage Stabilzer4.jpg","/src/assets/images/products/Three Phase Air Cooled Servo Voltage Stabilzer5.jpg","/src/assets/images/products/Three Phase Air Cooled Servo Voltage Stabilzer6.jpg","/src/assets/images/products/Three Phase Air Cooled Servo Voltage Stabilzer7.jpg"],
-    cataloguePdf: "/src/assets/images/products/combined product display.pdf",
+    images: ["/images/products/Three Phase Air Cooled Servo Voltage Stabilzer.jpg","/images/products/Three Phase Air Cooled Servo Voltage Stabilzer1.jpg","/images/products/Three Phase Air Cooled Servo Voltage Stabilzer2.jpg","/images/products/Three Phase Air Cooled Servo Voltage Stabilzer3.jpg","/images/products/Three Phase Air Cooled Servo Voltage Stabilzer4.jpg","/images/products/Three Phase Air Cooled Servo Voltage Stabilzer5.jpg","/images/products/Three Phase Air Cooled Servo Voltage Stabilzer6.jpg","/images/products/Three Phase Air Cooled Servo Voltage Stabilzer7.jpg"],
+    cataloguePdf: "/images/products/combined product display.pdf",
     category: "Stabilizer",
   },
   {
@@ -45,8 +45,8 @@ export const products = [
     name: "APFC Panel",
     shortDesc: "Automatic Power Factor Correction panel reduces energy wastage and improves power quality.",
     fullDesc: "APFC panels automatically manage reactive power, thus bringing power factor to optimal limits and saving energy costs...",
-    images: ["/src/assets/images/products/Automatic Power Factor Corrector Panel(APFC).jpg","/src/assets/images/products/Automatic Power Factor Corrector Panel(APFC)1.jpg"],
-    cataloguePdf: "/src/assets/images/products/combined product display.pdf",
+    images: ["/images/products/Automatic Power Factor Corrector Panel(APFC).jpg","/images/products/Automatic Power Factor Corrector Panel(APFC)1.jpg"],
+    cataloguePdf: "/images/products/combined product display.pdf",
     category: "Panel",
   },
   {
@@ -55,8 +55,8 @@ export const products = [
     name: "Automatic Voltage Regulator",
     shortDesc: "Advanced design with faster correction rate for reliable and consistent voltage regulation.",
     fullDesc: "Providing highly precise regulation and protection for sensitive equipment in variable voltage situations...",
-    images: ["/src/assets/images/products/Automatic Voltage Regulator(AVR).jpg","/src/assets/images/products/Automatic Voltage Regulator(AVR)1.jpg","/src/assets/images/products/Automatic Voltage Regulator(AVR)2.jpg"],
-    cataloguePdf: "/src/assets/images/products/combined product display.pdf",
+    images: ["/images/products/Automatic Voltage Regulator(AVR).jpg","/images/products/Automatic Voltage Regulator(AVR)1.jpg","/images/products/Automatic Voltage Regulator(AVR)2.jpg"],
+    cataloguePdf: "/images/products/combined product display.pdf",
     category: "Stabilizer",
   },
   {
@@ -65,8 +65,8 @@ export const products = [
     name: "Online UPS",
     shortDesc: "MOSFET technology for higher efficiency — ideal for data-critical applications and sensitive equipment.",
     fullDesc: "Online uninterrupted power supply ensuring continuous operations without any switchover time...",
-    images: ["/src/assets/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer.jpg","/src/assets/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer1.jpg","/src/assets/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer2.jpg","/src/assets/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer3.jpg","/src/assets/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer4.jpg","/src/assets/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer5.jpg","/src/assets/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer6.jpg"],
-    cataloguePdf: "/src/assets/images/products/combined product display.pdf",
+    images: ["/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer.jpg","/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer1.jpg","/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer2.jpg","/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer3.jpg","/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer4.jpg","/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer5.jpg","/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer6.jpg"],
+    cataloguePdf: "/images/products/combined product display.pdf",
     category: "UPS",
   }
 ];

@@ -27,7 +27,7 @@ const AboutStrip = () => {
             <div className="relative">
               <div className="aspect-video rounded-xl overflow-hidden shadow-2xl">
                 <img 
-                  src="/src/assets/images/hero/DSC_2367.JPG" 
+                  src="/images/hero/DSC_2367.JPG" 
                   alt="Selvon Manufacturing Facility" 
                   className="w-full h-full object-cover"
                 />

@@ -12,7 +12,7 @@ import 'swiper/css/pagination';
 const slides = [
   {
     id: 1,
-    image: "/src/assets/images/hero/DSC_2367.JPG", // Ensure image exists or will gracefully fail
+    image: "/images/hero/DSC_2367.JPG", // Ensure image exists or will gracefully fail
     eyebrow: "Established in 1986",
     headline: "India's Leading Manufacturer of Power Conditioning Equipment",
     subtext: "Delivering reliable, efficient, and robust power solutions for over 35 years.",
@@ -23,7 +23,7 @@ const slides = [
   },
   {
     id: 2,
-    image: "/src/assets/images/hero/DSC_2368.JPG",
+    image: "/images/hero/DSC_2368.JPG",
     eyebrow: "Stringent Quality Standards",
     headline: "Servo Controlled Voltage Stabilizers",
     subtext: "Designed with heavy-section electrolytic grade materials for industrial reliability.",
@@ -34,7 +34,7 @@ const slides = [
   },
   {
     id: 3,
-    image: "/src/assets/images/hero/DSC_2369.JPG",
+    image: "/images/hero/DSC_2369.JPG",
     eyebrow: "Advanced Technology",
     headline: "Static Voltage Stabilizers & UPS",
     subtext: "State-of-the-art IGBT technology without moving parts for instantaneous correction.",
