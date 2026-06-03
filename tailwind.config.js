@@ -1,9 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
-  ],
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
       colors: {
@@ -19,7 +16,7 @@ export default {
         body: ["'Source Sans 3'", "sans-serif"],
       },
       animation: {
-        "marquee": "marquee 30s linear infinite",
+        marquee: "marquee 30s linear infinite",
         "fade-up": "fadeUp 0.6s ease forwards",
         "pulse-ring": "pulseRing 2s ease-out infinite",
       },
@@ -35,9 +32,9 @@ export default {
         pulseRing: {
           "0%": { transform: "scale(1)", opacity: "0.8" },
           "100%": { transform: "scale(1.6)", opacity: "0" },
-        }
-      }
+        },
+      },
     },
   },
   plugins: [],
-}
+};

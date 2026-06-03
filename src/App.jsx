@@ -1,22 +1,26 @@
-import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import { HelmetProvider } from 'react-helmet-async';
-import Navbar from './components/layout/Navbar';
-import WhatsAppButton from './components/layout/WhatsAppButton';
-import Footer from './components/layout/Footer';
-import Home from './pages/Home';
-import About from './pages/About';
-import Products from './pages/Products';
-import ProductDetail from './pages/ProductDetail';
-import Blog from './pages/Blog';
-import BlogPost from './pages/BlogPost';
-import Clients from './pages/Clients';
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { HelmetProvider } from "react-helmet-async";
+import Navbar from "./components/layout/Navbar";
+import WhatsAppButton from "./components/layout/WhatsAppButton";
+import Footer from "./components/layout/Footer";
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Products from "./pages/Products";
+import ProductDetail from "./pages/ProductDetail";
+import Blog from "./pages/Blog";
+import BlogPost from "./pages/BlogPost";
+import Clients from "./pages/Clients";
 
-import Contact from './pages/Contact';
-import Enquire from './pages/Enquire';
+import Contact from "./pages/Contact";
+import Enquire from "./pages/Enquire";
 
 // Placeholder for other pages to avoid errors
-const PlaceholderPage = ({ title }) => <div className="pt-24 min-h-screen"><h1 className="text-3xl text-center">{title} Page under construction</h1></div>;
+const PlaceholderPage = ({ title }) => (
+  <div className="pt-24 min-h-screen">
+    <h1 className="text-3xl text-center">{title} Page under construction</h1>
+  </div>
+);
 
 function App() {
   return (
@@ -36,7 +40,10 @@ function App() {
 
               <Route path="/contact" element={<Contact />} />
               <Route path="/enquire" element={<Enquire />} />
-              <Route path="*" element={<PlaceholderPage title="404 Not Found" />} />
+              <Route
+                path="*"
+                element={<PlaceholderPage title="404 Not Found" />}
+              />
             </Routes>
           </main>
           <Footer />

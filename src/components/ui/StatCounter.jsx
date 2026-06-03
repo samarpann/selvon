@@ -1,8 +1,14 @@
-import React from 'react';
-import CountUp from 'react-countup';
-import { useInView } from 'react-intersection-observer';
+import React from "react";
+import CountUp from "react-countup";
+import { useInView } from "react-intersection-observer";
 
-const StatCounter = ({ value, label, suffix = "", prefix = "", duration = 2.5 }) => {
+const StatCounter = ({
+  value,
+  label,
+  suffix = "",
+  prefix = "",
+  duration = 2.5,
+}) => {
   const [ref, inView] = useInView({
     triggerOnce: true,
     threshold: 0.5,
@@ -11,7 +17,10 @@ const StatCounter = ({ value, label, suffix = "", prefix = "", duration = 2.5 })
   const CountUpComponent = CountUp.default || CountUp;
 
   return (
-    <div ref={ref} className="flex flex-col items-center justify-center p-6 text-center">
+    <div
+      ref={ref}
+      className="flex flex-col items-center justify-center p-6 text-center"
+    >
       <div className="text-4xl md:text-5xl font-bold text-primary mb-2 font-heading">
         {inView ? (
           <CountUpComponent

@@ -4,8 +4,9 @@ export const blogs = [
     title: "Importance of Voltage Stabilizers in Industries",
     slug: "importance-voltage-stabilizers",
     date: "2023-10-15",
-    summary: "Discover why industrial applications need reliable voltage stabilizers to prevent equipment failure.",
+    summary:
+      "Discover why industrial applications need reliable voltage stabilizers to prevent equipment failure.",
     image: "/images/gallery/DSC_4251.JPG",
-    content: "Full content goes here..."
-  }
+    content: "Full content goes here...",
+  },
 ];

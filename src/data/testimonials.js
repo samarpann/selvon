@@ -4,6 +4,7 @@ export const testimonials = [
     name: "John Doe",
     company: "Manufacturing Inc.",
     rating: 5,
-    quote: "Selvon's stabilizers have significantly improved our factory's uptime."
-  }
+    quote:
+      "Precision Control Instruments's stabilizers have significantly improved our factory's uptime.",
+  },
 ];

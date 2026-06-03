@@ -1,6 +1,6 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { company } from '../../data/companyInfo';
+import React from "react";
+import { Link } from "react-router-dom";
+import { company } from "../../data/companyInfo";
 
 const Navbar = () => {
   return (
@@ -14,17 +14,32 @@ const Navbar = () => {
       </div>
       <nav className="container mx-auto px-4 py-4 flex justify-between items-center">
         <Link to="/" className="text-2xl font-bold text-primary">
-          Selvon
+          Precision Control Instruments
         </Link>
         <div className="hidden md:flex gap-6 items-center">
-          <Link to="/" className="hover:text-accent">Home</Link>
-          <Link to="/about" className="hover:text-accent">About</Link>
-          <Link to="/products" className="hover:text-accent">Products</Link>
-          <Link to="/clients" className="hover:text-accent">Clients</Link>
+          <Link to="/" className="hover:text-accent">
+            Home
+          </Link>
+          <Link to="/about" className="hover:text-accent">
+            About
+          </Link>
+          <Link to="/products" className="hover:text-accent">
+            Products
+          </Link>
+          <Link to="/clients" className="hover:text-accent">
+            Clients
+          </Link>
 
-          <Link to="/blog" className="hover:text-accent">Blog</Link>
-          <Link to="/contact" className="hover:text-accent">Contact</Link>
-          <Link to="/enquire" className="bg-accent text-white px-4 py-2 rounded-md font-semibold hover:bg-accent-light transition">
+          <Link to="/blog" className="hover:text-accent">
+            Blog
+          </Link>
+          <Link to="/contact" className="hover:text-accent">
+            Contact
+          </Link>
+          <Link
+            to="/enquire"
+            className="bg-accent text-white px-4 py-2 rounded-md font-semibold hover:bg-accent-light transition"
+          >
             Enquire Now
           </Link>
         </div>
