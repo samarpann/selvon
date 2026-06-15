@@ -17,7 +17,7 @@ const Products = () => {
       : products.filter((p) => p.category === activeCategory);
 
   return (
-    <div className="flex flex-col min-h-screen bg-neutral">
+    <PageTransition className="flex flex-col min-h-screen bg-neutral">
       <Helmet>
         <title>
           Our Products | Precision Control Instruments Instruments Pvt. Ltd.
@@ -75,7 +75,7 @@ const Products = () => {
           </AnimatedSection>
         </div>
       </main>
-    </div>
+    </PageTransition>
   );
 };
 

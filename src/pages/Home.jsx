@@ -4,10 +4,11 @@ import HeroCarousel from "../components/home/HeroCarousel";
 import AboutStrip from "../components/home/AboutStrip";
 import FeaturedProducts from "../components/home/FeaturedProducts";
 import ClientsStrip from "../components/home/ClientsStrip";
+import PageTransition from "../components/ui/PageTransition";
 
 const Home = () => {
   return (
-    <div className="flex flex-col min-h-screen">
+    <PageTransition className="flex flex-col min-h-screen">
       <Helmet>
         <title>
           Home | Precision Control Instruments Instruments Pvt. Ltd.
@@ -24,7 +25,7 @@ const Home = () => {
         <FeaturedProducts />
         <ClientsStrip />
       </main>
-    </div>
+    </PageTransition>
   );
 };
 

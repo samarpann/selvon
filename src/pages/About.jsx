@@ -3,10 +3,11 @@ import { Helmet } from "react-helmet-async";
 import { company } from "../data/companyInfo";
 import AboutStrip from "../components/home/AboutStrip";
 import AnimatedSection from "../components/ui/AnimatedSection";
+import PageTransition from "../components/ui/PageTransition";
 
 const About = () => {
   return (
-    <div className="flex flex-col min-h-screen bg-neutral">
+    <PageTransition className="flex flex-col min-h-screen bg-neutral">
       <Helmet>
         <title>About Us | Precision Control Instruments Instruments</title>
         <meta
@@ -57,7 +58,7 @@ const About = () => {
           </div>
         </section>
       </main>
-    </div>
+    </PageTransition>
   );
 };
 

@@ -27,7 +27,7 @@ const Enquire = () => {
   };
 
   return (
-    <div className="flex flex-col min-h-screen bg-neutral pt-24 pb-16">
+    <PageTransition className="flex flex-col min-h-screen bg-neutral pt-24 pb-16">
       <Helmet>
         <title>Enquire Now | Precision Control Instruments Instruments</title>
         <meta
@@ -256,7 +256,7 @@ const Enquire = () => {
           </div>
         </AnimatedSection>
       </div>
-    </div>
+    </PageTransition>
   );
 };
 

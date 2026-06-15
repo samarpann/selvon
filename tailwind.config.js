@@ -4,12 +4,12 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#003087",
-        "primary-dark": "#001f5e",
-        accent: "#e8a000",
-        "accent-light": "#ffd166",
-        neutral: "#f5f5f5",
-        dark: "#111827",
+        primary: "#6D4C41",
+        "primary-dark": "#4E342E",
+        accent: "#D4A373",
+        "accent-light": "#FAEDCD",
+        neutral: "#FEFAE0",
+        dark: "#1A1210",
       },
       fontFamily: {
         heading: ["'Montserrat'", "sans-serif"],

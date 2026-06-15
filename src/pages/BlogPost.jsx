@@ -20,7 +20,7 @@ const BlogPost = () => {
   }
 
   return (
-    <div className="flex flex-col min-h-screen bg-neutral pt-24 pb-16">
+    <PageTransition className="flex flex-col min-h-screen bg-neutral pt-24 pb-16">
       <Helmet>
         <title>{post.title} | Precision Control Instruments Blog</title>
         <meta name="description" content={post.summary} />
@@ -81,7 +81,7 @@ const BlogPost = () => {
           </div>
         </AnimatedSection>
       </main>
-    </div>
+    </PageTransition>
   );
 };
 

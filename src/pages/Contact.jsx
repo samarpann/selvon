@@ -5,7 +5,7 @@ import AnimatedSection from "../components/ui/AnimatedSection";
 
 const Contact = () => {
   return (
-    <div className="flex flex-col min-h-screen bg-neutral">
+    <PageTransition className="flex flex-col min-h-screen bg-neutral">
       <Helmet>
         <title>Contact Us | Precision Control Instruments Instruments</title>
         <meta
@@ -86,7 +86,7 @@ const Contact = () => {
           </AnimatedSection>
         </div>
       </main>
-    </div>
+    </PageTransition>
   );
 };
 

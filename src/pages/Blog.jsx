@@ -6,7 +6,7 @@ import AnimatedSection from "../components/ui/AnimatedSection";
 
 const Blog = () => {
   return (
-    <div className="flex flex-col min-h-screen bg-neutral">
+    <PageTransition className="flex flex-col min-h-screen bg-neutral">
       <Helmet>
         <title>Blog & News | Precision Control Instruments Instruments</title>
         <meta
@@ -91,7 +91,7 @@ const Blog = () => {
           </AnimatedSection>
         </div>
       </main>
-    </div>
+    </PageTransition>
   );
 };
 

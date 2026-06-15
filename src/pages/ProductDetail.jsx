@@ -30,7 +30,7 @@ const ProductDetail = () => {
     .slice(0, 3);
 
   return (
-    <div className="flex flex-col min-h-screen bg-neutral pt-24 pb-16">
+    <PageTransition className="flex flex-col min-h-screen bg-neutral pt-24 pb-16">
       <Helmet>
         <title>
           {product.name} | Precision Control Instruments Instruments
@@ -147,7 +147,7 @@ const ProductDetail = () => {
           </div>
         </AnimatedSection>
       </div>
-    </div>
+    </PageTransition>
   );
 };
 

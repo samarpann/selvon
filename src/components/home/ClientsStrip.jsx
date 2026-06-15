@@ -1,20 +1,24 @@
 import React from "react";
 import { clients } from "../../data/clients";
+import AnimatedSection from "../ui/AnimatedSection";
 
 const ClientsStrip = () => {
   // Duplicate the clients list to ensure a seamless infinite scroll loop
   const marqueeClients = [...clients, ...clients, ...clients, ...clients];
 
   return (
-    <section className="py-12 bg-white overflow-hidden border-y border-gray-100">
-      <div className="container mx-auto px-4 mb-8 text-center">
-        <h2 className="text-sm font-bold text-accent uppercase tracking-widest mb-2">
+    <section className="py-16 bg-white overflow-hidden border-y border-gray-100 relative">
+      {/* Decorative gradient */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-primary/5 rounded-full blur-3xl -z-10"></div>
+
+      <AnimatedSection className="container mx-auto px-4 mb-12 text-center" animationType="fadeUp">
+        <h2 className="text-sm font-bold text-accent uppercase tracking-[0.2em] mb-3">
           Our Trusted Partners
         </h2>
-        <h3 className="text-2xl md:text-3xl font-bold text-dark">
+        <h3 className="text-3xl md:text-4xl font-extrabold text-dark tracking-tight">
           Clients We Serve
         </h3>
-      </div>
+      </AnimatedSection>
 
       <div className="relative w-full flex overflow-x-hidden group">
         <div className="flex w-max animate-marquee space-x-12 px-6 group-hover:[animation-play-state:paused]">

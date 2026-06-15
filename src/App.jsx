@@ -1,6 +1,7 @@
 import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
+import { AnimatePresence } from "framer-motion";
 import Navbar from "./components/layout/Navbar";
 import WhatsAppButton from "./components/layout/WhatsAppButton";
 import Footer from "./components/layout/Footer";
@@ -22,29 +23,38 @@ const PlaceholderPage = ({ title }) => (
   </div>
 );
 
+function AnimatedRoutes() {
+  const location = useLocation();
+  return (
+    <AnimatePresence mode="wait">
+      <Routes location={location} key={location.pathname}>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/products" element={<Products />} />
+        <Route path="/products/:slug" element={<ProductDetail />} />
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogPost />} />
+        <Route path="/clients" element={<Clients />} />
+
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/enquire" element={<Enquire />} />
+        <Route
+          path="*"
+          element={<PlaceholderPage title="404 Not Found" />}
+        />
+      </Routes>
+    </AnimatePresence>
+  );
+}
+
 function App() {
   return (
     <HelmetProvider>
       <Router>
-        <div className="flex flex-col min-h-screen">
+        <div className="flex flex-col min-h-screen overflow-hidden">
           <Navbar />
           <main className="flex-grow">
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/about" element={<About />} />
-              <Route path="/products" element={<Products />} />
-              <Route path="/products/:slug" element={<ProductDetail />} />
-              <Route path="/blog" element={<Blog />} />
-              <Route path="/blog/:slug" element={<BlogPost />} />
-              <Route path="/clients" element={<Clients />} />
-
-              <Route path="/contact" element={<Contact />} />
-              <Route path="/enquire" element={<Enquire />} />
-              <Route
-                path="*"
-                element={<PlaceholderPage title="404 Not Found" />}
-              />
-            </Routes>
+            <AnimatedRoutes />
           </main>
           <Footer />
           <WhatsAppButton />

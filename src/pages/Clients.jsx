@@ -9,7 +9,7 @@ import ClientsStrip from "../components/home/ClientsStrip";
 
 const Clients = () => {
   return (
-    <div className="flex flex-col min-h-screen bg-neutral">
+    <PageTransition className="flex flex-col min-h-screen bg-neutral">
       <Helmet>
         <title>Our Clients | Precision Control Instruments Instruments</title>
         <meta
@@ -147,7 +147,7 @@ const Clients = () => {
           </AnimatedSection>
         </div>
       </main>
-    </div>
+    </PageTransition>
   );
 };
 
