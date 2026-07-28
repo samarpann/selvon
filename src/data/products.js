@@ -9,13 +9,6 @@ export const products = [
       "Voltage fluctuation not just affects the working environment in an office or home, but also leads to damage to appliances such as refrigerators, washing machines, AC, coolers, and other machines. That's why every household or organization needs a constant power supply. Considering this problem on a serious note, Precision Control Instruments brings you world-class servo voltage stabilizers. Our stabilizer is designed to provide constant electricity and causes desired productivity. It features to correct voltage automatically and continuously, offers continuous energy without any disruption within the waveform to help the device work efficiently and for a long time. As one of the leading servo voltage stabilizer manufacturers, we offer you guaranteed and reliable equipment for both domestic and industrial use. At Precision Control Instruments, we develop all our products under the guidance of an experienced and skilled team of engineers.",
     images: [
       "/images/products/Single Phase Air Cooled Servo Voltage Stabilizer.jpg",
-      "/images/products/Single Phase Air Cooled Servo Voltage Stabilizer1.jpg",
-      "/images/products/Single Phase Air Cooled Servo Voltage Stabilizer2.jpg",
-      "/images/products/Single Phase Air Cooled Servo Voltage Stabilizer3.jpg",
-      "/images/products/Single Phase Air Cooled Servo Voltage Stabilizer4.jpg",
-      "/images/products/Single Phase Air Cooled Servo Voltage Stabilizer5.jpg",
-      "/images/products/Single Phase Air Cooled Servo Voltage Stabilizer6.jpg",
-      "/images/products/Single Phase Air Cooled Servo Voltage Stabilizer7.jpg",
     ], // Ensure these paths align with your imports if needed, or we'll adjust later
     cataloguePdf: "/images/products/combined product display.pdf",
     category: "Stabilizer",
@@ -44,8 +37,6 @@ export const products = [
       "The LT isolation transformers provide total electrical and galvanic isolation between primary and secondary windings...",
     images: [
       "/images/products/Isolation Transformer(IT).jpg",
-      "/images/products/Isolation Transformer(IT)1.jpg",
-      "/images/products/Isolation Transformer(IT)2.jpg",
     ],
     cataloguePdf: "/images/products/combined product display.pdf",
     category: "Transformer",
@@ -60,13 +51,6 @@ export const products = [
       "State of the art IGBT based static voltage stabilizers without moving parts for instantaneous correction...",
     images: [
       "/images/products/Three Phase Air Cooled Servo Voltage Stabilzer.jpg",
-      "/images/products/Three Phase Air Cooled Servo Voltage Stabilzer1.jpg",
-      "/images/products/Three Phase Air Cooled Servo Voltage Stabilzer2.jpg",
-      "/images/products/Three Phase Air Cooled Servo Voltage Stabilzer3.jpg",
-      "/images/products/Three Phase Air Cooled Servo Voltage Stabilzer4.jpg",
-      "/images/products/Three Phase Air Cooled Servo Voltage Stabilzer5.jpg",
-      "/images/products/Three Phase Air Cooled Servo Voltage Stabilzer6.jpg",
-      "/images/products/Three Phase Air Cooled Servo Voltage Stabilzer7.jpg",
     ],
     cataloguePdf: "/images/products/combined product display.pdf",
     category: "Stabilizer",
@@ -81,7 +65,6 @@ export const products = [
       "APFC panels automatically manage reactive power, thus bringing power factor to optimal limits and saving energy costs...",
     images: [
       "/images/products/Automatic Power Factor Corrector Panel(APFC).jpg",
-      "/images/products/Automatic Power Factor Corrector Panel(APFC)1.jpg",
     ],
     cataloguePdf: "/images/products/combined product display.pdf",
     category: "Panel",
@@ -96,8 +79,6 @@ export const products = [
       "Providing highly precise regulation and protection for sensitive equipment in variable voltage situations...",
     images: [
       "/images/products/Automatic Voltage Regulator(AVR).jpg",
-      "/images/products/Automatic Voltage Regulator(AVR)1.jpg",
-      "/images/products/Automatic Voltage Regulator(AVR)2.jpg",
     ],
     cataloguePdf: "/images/products/combined product display.pdf",
     category: "Stabilizer",
@@ -112,12 +93,6 @@ export const products = [
       "Online uninterrupted power supply ensuring continuous operations without any switchover time...",
     images: [
       "/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer.jpg",
-      "/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer1.jpg",
-      "/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer2.jpg",
-      "/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer3.jpg",
-      "/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer4.jpg",
-      "/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer5.jpg",
-      "/images/products/Three Phase Oil Cooled Servo Voltage Stabilizer6.jpg",
     ],
     cataloguePdf: "/images/products/combined product display.pdf",
     category: "UPS",

@@ -138,6 +138,12 @@ const Footer = () => {
                 <motion.span whileHover={{ scale: 1.2 }} className="text-primary">✉️</motion.span>
                 <span className="group-hover:text-white transition-colors">{company.emails[0]}</span>
               </li>
+              {company.gst && (
+                <li className="flex items-center gap-3 text-gray-400 group cursor-pointer">
+                  <motion.span whileHover={{ scale: 1.2 }} className="text-primary">🏢</motion.span>
+                  <span className="group-hover:text-white transition-colors">GST NO. {company.gst}</span>
+                </li>
+              )}
             </ul>
           </motion.div>
         </motion.div>

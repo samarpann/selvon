@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet-async";
 import { products } from "../data/products";
 import ProductCard from "../components/ui/ProductCard";
 import AnimatedSection from "../components/ui/AnimatedSection";
+import PageTransition from "../components/ui/PageTransition";
 
 const Products = () => {
   const [activeCategory, setActiveCategory] = useState("All");

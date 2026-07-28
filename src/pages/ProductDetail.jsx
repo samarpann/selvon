@@ -9,6 +9,7 @@ import "swiper/css/pagination";
 import { products } from "../data/products";
 import ProductCard from "../components/ui/ProductCard";
 import AnimatedSection from "../components/ui/AnimatedSection";
+import PageTransition from "../components/ui/PageTransition";
 
 const ProductDetail = () => {
   const { slug } = useParams();

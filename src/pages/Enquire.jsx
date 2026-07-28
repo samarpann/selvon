@@ -4,6 +4,7 @@ import { useForm } from "react-hook-form";
 import { toast, Toaster } from "react-hot-toast";
 import { products } from "../data/products";
 import AnimatedSection from "../components/ui/AnimatedSection";
+import PageTransition from "../components/ui/PageTransition";
 
 const Enquire = () => {
   const {

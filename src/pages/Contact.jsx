@@ -2,6 +2,7 @@ import React from "react";
 import { Helmet } from "react-helmet-async";
 import { company } from "../data/companyInfo";
 import AnimatedSection from "../components/ui/AnimatedSection";
+import PageTransition from "../components/ui/PageTransition";
 
 const Contact = () => {
   return (
@@ -40,6 +41,7 @@ const Contact = () => {
                 Visit Our Factory
               </h3>
               <p className="text-gray-600">{company.address}</p>
+              {company.gst && <p className="text-gray-600 mt-2 font-semibold">GST NO: {company.gst}</p>}
             </div>
 
             <div className="bg-white p-8 rounded-2xl shadow-sm text-center flex flex-col items-center">
@@ -71,10 +73,10 @@ const Contact = () => {
           <AnimatedSection className="bg-white rounded-2xl shadow-sm overflow-hidden p-2">
             {/* 
               Using an iframe to embed Google Maps based on the address.
-              C-48, Sector-63, Noida-201301
+              R-8, MAIN MARKET, SHAKARPUR, DELHI-110092
             */}
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.1385493035384!2d77.38202537549914!3d28.625611675668612!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce545a4a58b8f%3A0xc3f835fa9e924d55!2sSector%2063%2C%20Noida%2C%20Uttar%20Pradesh%20201301!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              src="https://maps.google.com/maps?q=R-8,MAIN%20MARKET,SHAKARPUR,DELHI-110092&t=&z=13&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="450"
               style={{ border: 0, borderRadius: "12px" }}

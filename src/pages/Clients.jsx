@@ -6,6 +6,7 @@ import { clients } from "../data/clients";
 import { testimonials } from "../data/testimonials";
 import AnimatedSection from "../components/ui/AnimatedSection";
 import ClientsStrip from "../components/home/ClientsStrip";
+import PageTransition from "../components/ui/PageTransition";
 
 const Clients = () => {
   return (
