@@ -12,6 +12,7 @@ import ProductDetail from "./pages/ProductDetail";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import Clients from "./pages/Clients";
+import Industries from "./pages/Industries";
 
 import Contact from "./pages/Contact";
 import Enquire from "./pages/Enquire";
@@ -35,6 +36,7 @@ function AnimatedRoutes() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/:slug" element={<BlogPost />} />
         <Route path="/clients" element={<Clients />} />
+        <Route path="/industries-we-serve" element={<Industries />} />
 
         <Route path="/contact" element={<Contact />} />
         <Route path="/enquire" element={<Enquire />} />
